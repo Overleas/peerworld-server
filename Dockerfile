@@ -18,10 +18,9 @@ ENV SHAREDWORLD_PUBLIC_URL=https://peerworld-server.onrender.com
 ENV SW_PUBLIC_BASE_URL=https://peerworld-server.onrender.com
 ENV SHAREDWORLD_INTEGRATION_DB_FILE=/app/data/sharedworld.db
 ENV SHAREDWORLD_INTEGRATION_BLOB_DIR=/app/data/blobs
-ENV SW_ALLOW_DEV_AUTH=true
-ENV SW_DEV_AUTH_SECRET=dev-secret
-ENV SW_ALLOW_DEV_INSECURE_E4MC=true
-ENV SW_SIGNING_SECRET=sharedworld-secret
+# Configure SW_SIGNING_SECRET (and optionally SW_ALLOW_DEV_AUTH / SW_DEV_AUTH_SECRET
+# for offline-mode servers) at runtime via container environment variables.
+ENV SW_ALLOW_DEV_AUTH=false
 
 EXPOSE 7860
 
